@@ -8,6 +8,19 @@ most of it runs on linux. i like plain files, local databases, and tools that le
 
 [full portfolio](https://virinvictus.github.io/) · [the annals](https://virinvictus.github.io/patchnotes/)
 
+## selected work
+
+Six entry points into the portfolio, chosen for the engineering problems they address:
+
+| Project | What to look at |
+| --- | --- |
+| [CalibreQuarry](https://github.com/VirInvictus/CalibreQuarry) | Library-scale data auditing, read-only defaults, and the shared cquarry ecosystem. |
+| [bindery-cli](https://github.com/VirInvictus/bindery-cli) | EPUB repair, validation before replacement, and upstream interoperability. |
+| [OpenDS](https://github.com/VirInvictus/opends) | Bytecode disassembly, binary formats, and reverse-engineering research. |
+| [Framework](https://github.com/VirInvictus/Framework) | Native C document viewer integrating multiple rendering backends. |
+| [Conservatory](https://github.com/VirInvictus/Conservatory) | Rust desktop audio, persistent library state, and playback integration. |
+| [dragon-agents](https://github.com/VirInvictus/dragon-agents) | Agent routing, bounded write permissions, and release review workflows. |
+
 ## calibre ecosystem
 
 - **[CalibreQuarry](https://github.com/VirInvictus/CalibreQuarry)** audits large Calibre libraries from the terminal. [cquarry](https://github.com/VirInvictus/cquarry) is the Python database and search library underneath it. Reads are the default; writes are opt-in. [cquarry-plugins](https://github.com/VirInvictus/cquarry-plugins) adds tools for ISBNs, duplicates, and metadata cleanup.
