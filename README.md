@@ -14,10 +14,10 @@ Six entry points into the portfolio, chosen for the engineering problems they ad
 
 | Project | What to look at |
 | --- | --- |
-| [CalibreQuarry](https://github.com/VirInvictus/CalibreQuarry) | Library-scale data auditing, read-only defaults, and the shared cquarry ecosystem. |
+| [CalibreQuarry](https://github.com/VirInvictus/CalibreQuarry) | Library-scale data auditing with read-only defaults, on the shared cquarry ecosystem. |
 | [bindery-cli](https://github.com/VirInvictus/bindery-cli) | EPUB repair, validation before replacement, and upstream interoperability. |
 | [OpenDS](https://github.com/VirInvictus/opends) | Bytecode disassembly, binary formats, and reverse-engineering research. |
-| [Framework](https://github.com/VirInvictus/Framework) | Native C document viewer integrating multiple rendering backends. |
+| [Framework](https://github.com/VirInvictus/Framework) | Native C document viewer built on MuPDF, DjVuLibre, and WebKitGTK. |
 | [Conservatory](https://github.com/VirInvictus/Conservatory) | Rust desktop audio, persistent library state, and playback integration. |
 | [dragon-agents](https://github.com/VirInvictus/dragon-agents) | Agent routing, bounded write permissions, and release review workflows. |
 
